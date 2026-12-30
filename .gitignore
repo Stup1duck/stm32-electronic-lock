@@ -1,0 +1,20 @@
+# Build outputs
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# IDE & Debug launch configs
+*.launch
+.metadata/
+
+# OS temporary files
+Thumbs.db
+.DS_Store
